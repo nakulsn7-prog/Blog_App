@@ -1,0 +1,4 @@
+class AppSecrets{
+  static const supabaseUrl='https://vvzqrfpljytmbzlarfog.supabase.co';
+  static const supabaseAnonKey='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ2enFyZnBsanl0bWJ6bGFyZm9nIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA0Njc4ODgsImV4cCI6MjA5NjA0Mzg4OH0.848q3-pRSpbbpM615Irb5IV-FeitQFp45lJ3uwX5eFY';
+}

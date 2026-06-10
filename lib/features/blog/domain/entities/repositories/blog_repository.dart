@@ -1,0 +1,16 @@
+import 'package:blog_app/core/error/failures.dart';
+import 'package:blog_app/features/blog/domain/entities/blog.dart';
+import 'package:fpdart/fpdart.dart';
+import 'package:image_picker/image_picker.dart';
+
+abstract interface class BlogRepository {
+  Future<Either<Failure, Blog>> uploadBlog({
+    required XFile image,
+    required String title,
+    required String content,
+    required String posterId,
+    required List<String> topics,
+  });
+
+  Future<Either<Failure, List<Blog>>> getAllBlogs();
+}
