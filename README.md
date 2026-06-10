@@ -1,17 +1,33 @@
-# blog_app
+# Blog App
 
-A new Flutter project.
+A cross-platform blog application built with Flutter and Supabase.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- User authentication (sign up / login) via Supabase Auth
+- Create and publish blog posts with images
+- Browse a feed of all published blogs
+- View individual blog posts with formatted content
+- Image picker for uploading blog cover images
+- Topic/category tagging (Technology, Business, Programming, Entertainment)
+- Reading time estimation for each post
+- Offline blog caching (native platforms)
+- Responsive UI with dark theme
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Flutter** — Cross-platform UI framework (Android, iOS, Web, Windows, macOS, Linux)
+- **Supabase** — Backend (PostgreSQL database, authentication, file storage)
+- **flutter_bloc** — State management
+- **get_it** — Dependency injection
+- **fpdart** — Functional programming (Either type for error handling)
+- **Hive 4 / Isar 4** — Local storage & offline caching
+- **image_picker** — Camera/gallery image selection
+- **internet_connection_checker_plus** — Network connectivity monitoring
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Architecture
+
+Clean architecture with separation of concerns:
+- **data** — Data sources (remote Supabase API, local Hive/Isar cache) and repository implementations
+- **domain** — Entities, repository interfaces, and use cases
+- **presentation** — Blocs, pages, and widgets
